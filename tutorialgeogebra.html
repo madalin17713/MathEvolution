@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial - GeoGebra</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="math-shapes">
+            <span class="shape" style="top: 20%; left: 10%;">∑</span>
+            <span class="shape" style="top: 50%; left: 20%;">π</span>
+            <span class="shape" style="top: 30%; left: 80%;">∞</span>
+            <span class="shape" style="top: 70%; left: 70%;">∫</span>
+            <span class="shape" style="top: 10%; left: 40%;">√</span>
+            <span class="shape" style="top: 60%; left: 30%;">θ</span>
+            <span class="shape" style="top: 80%; left: 60%;">λ</span>
+            <span class="shape" style="top: 40%; left: 90%;">Δ</span>
+        </div>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-square-root-alt"></i> Math Evolution
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Acasă</a></li>
+                        <li><a href="about.html">Despre</a></li>
+                        <li><a href="subject.html">Subiecte</a></li>
+                        <li><a href="gallery.html">Resurse educaționale dschise</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+<div style="text-align: center;">
+  <div class="container">
+     <h1>Ghid pas cu pas pentru a realiza un grafic în GeoGebra:</h1>
+     <h2>De Leuciuc Dominik și Tomoioagă Bogdan</h2>
+  </div>
+    <h1>Primii pași</h1>
+    <h2>1. Deschide GeoGebra:</h2>
+    <h2>Mergi pe net sau deschide aplicația GeoGebra de pe dispozitivul tău.</h2>
+        <img src="poza tutorial1.png" alt="turoeial">
+    <h1>2. Setează modulul Grafic:</h1>
+    <h2>Asigură-te că ești în modul Grafic. Dacă nu, selectează-l din meniul principal.</h2>
+        <img src="tutorial 2.png" alt="tutorial">
+    <h1>3. Definește prima curbă (curba verde):</h1>
+        <img src="tutorial3.png" alt="tutorial">
+    <h2>În caseta de intrare de jos, tastează următoarea comandă:</h2>
+    <h2>b = Curve(2 * cos(a * θ), 2 * sin(a * θ), θ, 0, 2π)</h2>
+    <h2>Aici, „a” este un parametru pe care îl vei defini mai târziu pentru a ajusta numărul de petale.</h2>
+    <h1>4. Definește a doua curbă (curba roșie):</h1>
+        <img src="tutorial4.png" alt="tutorial">
+    <h2>Adaugă în caseta de intrare următoarea comandă:</h2>
+    <h2>d = Curve(2 * cos(a * θ), 2 * sin(a * θ), θ, 0, 2π)</h2>
+    <h1>5. Adaugă un slider pentru parametrul „a”:</h1>
+    <img src="tutorial5.png" alt="tutorial">
+    <h2>Din bara de instrumente, selectează opțiunea Slider.</h2>
+    <h2>Creează un slider numit „a” și setează-i valorile între 1 și 15 (sau alt interval dorit).</h2>
+    <h1>6. Leagă curbele de slider:</h1>
+    <img src="tutorial 6.png" alt="proiect">
+    <h2>Curbele tale vor folosi acum valoarea lui „a” pentru a ajusta numărul de petale.</h2>
+    <h1>7. Personalizează graficul:</h1>
+    <img src="tutorial7.png" alt="turotial">
+    <h2>Selectează curba verde și schimbă culoarea din setările proprietăților (click dreapta pe curbă → „Proprietăți” → „Culoare”).</h2>
+    <h2>Fă același lucru pentru curba roșie.</h2>
+    <h1>8. Testează:</h1>
+    <h2>Mută slider-ul „a” pentru a vedea cum se schimbă graficul. Numărul de petale se va modifica în funcție de valoarea lui „a”.</h2>
+
+
+
+  </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-square-root-alt"></i> Math Evolution
+                </div>
+                <div class="footer-links">
+                    
+                    <h4></h4>
+        
+                    <ul>
+                        <col><a href="index.html"></a></col>
+                        <col><a href="about.html"></a></col>
+                        <col><a href="gallery.html"></a></col>
+                        <col><a href="topics.html"></a></col>
+                        <col><a href="contact.html"></a></col>
+                    </ul>
+                
+                </div>
+               
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 A website developed by Mădălin Ignat. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
